@@ -1,13 +1,8 @@
 package com.menzo.Product_Service.Modules.Variation.Repo;
 
-import com.menzo.Product_Service.Variation.Entity.VariationOption;
-import com.menzo.Product_Service.Variation.Repository.VariationOptionsRepository;
-import org.junit.jupiter.api.Test;
+import com.menzo.Product_Service.dep.Variation.Repository.VariationOptionsRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.transaction.annotation.Transactional;
-
-import java.util.List;
 
 @SpringBootTest
 class VariationsOptionsRepoTest {

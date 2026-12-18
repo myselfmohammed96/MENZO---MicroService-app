@@ -1,13 +1,13 @@
 package com.menzo.Product_Service.Modules.Product.Service;
 
 //import com.menzo.Product_Service.Dto.ProductDto.NewProductDto;
-import com.menzo.Product_Service.Category.Service.CategoryQueryService;
-import com.menzo.Product_Service.Product.Entity.ProductItem;
-import com.menzo.Product_Service.Product.Repository.ProductConfigurationRepository;
-import com.menzo.Product_Service.Product.Repository.ProductItemsRepository;
-import com.menzo.Product_Service.Product.Repository.ProductsRepository;
-import com.menzo.Product_Service.Variation.Repository.VariationOptionsRepository;
-import com.menzo.Product_Service.Product.Service.ProductCommandService;
+import com.menzo.Product_Service.dep.Category.Service.CategoryQueryService;
+import com.menzo.Product_Service.dep.Product.Entity.ProductItem;
+import com.menzo.Product_Service.dep.Product.Repository.ProductConfigurationRepository;
+import com.menzo.Product_Service.dep.Product.Repository.ProductItemsRepository;
+import com.menzo.Product_Service.dep.Product.Repository.ProductsRepository;
+import com.menzo.Product_Service.dep.Variation.Repository.VariationOptionsRepository;
+import com.menzo.Product_Service.dep.Product.Service.ProductCommandService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

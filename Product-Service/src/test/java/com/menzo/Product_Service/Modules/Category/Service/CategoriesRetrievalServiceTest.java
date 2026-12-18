@@ -1,8 +1,8 @@
 package com.menzo.Product_Service.Modules.Category.Service;
 
-import com.menzo.Product_Service.Category.Dto.NestedCategoryDto;
-import com.menzo.Product_Service.Category.Dto.CategoryDto;
-import com.menzo.Product_Service.Category.Service.CategoryQueryService;
+import com.menzo.Product_Service.dep.Category.Dto.NestedCategoryDto;
+import com.menzo.Product_Service.dep.Category.Dto.CategoryDto;
+import com.menzo.Product_Service.dep.Category.Service.CategoryQueryService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

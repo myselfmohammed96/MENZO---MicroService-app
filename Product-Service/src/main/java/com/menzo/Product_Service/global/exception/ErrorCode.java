@@ -1,0 +1,61 @@
+package com.menzo.Product_Service.global.exception;
+
+import lombok.Getter;
+import org.springframework.http.HttpStatus;
+
+@Getter
+public enum ErrorCode {
+
+    VALIDATION_FAILED(HttpStatus.BAD_REQUEST),
+    MALFORMED_REQUEST(HttpStatus.BAD_REQUEST),
+    UNAUTHENTICATED(HttpStatus.UNAUTHORIZED),
+    SELF_APPROVAL_NOT_ALLOWED(HttpStatus.FORBIDDEN),
+    SYSTEM_PROTECTED(HttpStatus.FORBIDDEN),
+
+    CATEGORY_NOT_FOUND(HttpStatus.NOT_FOUND),
+    SUB_CATEGORY_NOT_FOUND(HttpStatus.NOT_FOUND),
+    VARIATION_NOT_FOUND(HttpStatus.NOT_FOUND),
+    OPTION_NOT_FOUND(HttpStatus.NOT_FOUND),
+    COMPANY_NOT_FOUND(HttpStatus.NOT_FOUND),
+    PRODUCT_NOT_FOUND(HttpStatus.NOT_FOUND),
+    VARIANT_NOT_FOUND(HttpStatus.NOT_FOUND),
+    ITEM_NOT_FOUND(HttpStatus.NOT_FOUND),
+    IMAGE_NOT_FOUND(HttpStatus.NOT_FOUND),
+    STAGED_IMAGE_NOT_FOUND(HttpStatus.BAD_REQUEST),
+    DRAFT_NOT_FOUND(HttpStatus.NOT_FOUND),
+
+    DUPLICATE_NAME(HttpStatus.CONFLICT),
+    DUPLICATE_ABBREVIATION(HttpStatus.CONFLICT),
+    DUPLICATE_COLOR(HttpStatus.CONFLICT),
+    DUPLICATE_PRODUCT(HttpStatus.CONFLICT),
+    DUPLICATE_SKU(HttpStatus.CONFLICT),
+    DUPLICATE_VARIANT(HttpStatus.CONFLICT),
+    IN_USE(HttpStatus.CONFLICT),
+    HAS_CHILDREN(HttpStatus.CONFLICT),
+    INVALID_STATE(HttpStatus.CONFLICT),
+    INCOMPLETE_PRODUCT(HttpStatus.CONFLICT),
+    LAST_ITEM(HttpStatus.CONFLICT),
+    VERSION_CONFLICT(HttpStatus.CONFLICT),
+    CONCURRENT_UPDATE(HttpStatus.CONFLICT),
+    LIMIT_REACHED(HttpStatus.CONFLICT),
+
+    INVALID_IMAGE(HttpStatus.BAD_REQUEST),
+    IMAGE_TOO_LARGE(HttpStatus.PAYLOAD_TOO_LARGE),
+    IMAGE_DIMENSIONS_INVALID(HttpStatus.BAD_REQUEST),
+    IMAGE_COUNT_INVALID(HttpStatus.BAD_REQUEST),
+
+    COUNTRY_NOT_FOUND(HttpStatus.BAD_REQUEST),
+    COUNTRY_SERVICE_UNAVAILABLE(HttpStatus.SERVICE_UNAVAILABLE),
+
+    STORAGE_FAILED(HttpStatus.INTERNAL_SERVER_ERROR),
+    INTERNAL_ERROR(HttpStatus.INTERNAL_SERVER_ERROR),
+
+    OUT_OF_STOCK(HttpStatus.NOT_FOUND),     //  TODO: review the parameter for both
+    RESERVATION_NOT_FOUND(HttpStatus.NOT_FOUND);
+
+    private final HttpStatus status;
+
+    ErrorCode(HttpStatus status) {
+        this.status = status;
+    }
+}

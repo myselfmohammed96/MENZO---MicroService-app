@@ -1,7 +1,7 @@
 package com.menzo.Product_Service.Modules.Product.Service;
 
-import com.menzo.Product_Service.SearchAndFilter.Dto.FilterTypeDto;
-import com.menzo.Product_Service.Product.Service.ProductFilterService;
+import com.menzo.Product_Service.dep.SearchAndFilter.Dto.FilterTypeDto;
+import com.menzo.Product_Service.dep.Product.Service.ProductFilterService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

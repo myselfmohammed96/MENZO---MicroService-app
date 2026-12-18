@@ -1,13 +1,11 @@
 package com.menzo.Product_Service.Modules.Variation.Repo;
 
-import com.menzo.Product_Service.Variation.Entity.Variation;
-import com.menzo.Product_Service.Variation.Repository.VariationsRepository;
+import com.menzo.Product_Service.dep.Variation.Entity.Variation;
+import com.menzo.Product_Service.dep.Variation.Repository.VariationsRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
-import java.util.Arrays;
-import java.util.List;
 import java.util.Optional;
 
 @SpringBootTest

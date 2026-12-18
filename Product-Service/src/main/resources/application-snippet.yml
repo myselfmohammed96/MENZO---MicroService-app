@@ -1,0 +1,63 @@
+# ---- product-service ----
+app:
+  internal:
+    api-key: ${INTERNAL_API_KEY}          # >= 32 chars, same value in user-service and admin-service
+  catalog:
+    admin-id-header: X-Admin-Id           # set by admin-service from the verified X-User-Id
+    allow-self-approval: true             # false = the person who added a product cannot approve it
+    max-variants-per-product: 30
+    max-sizes-per-variant: 20
+    min-images-per-variant: 3
+    max-images-per-variant: 9
+    low-stock-threshold: 5                # customers see "only N left" at or below this
+    max-drafts-per-admin: 20
+    max-draft-size: 200KB
+    draft-ttl: 60d
+    staged-image-ttl: 14d
+    max-staged-images-per-admin: 100
+    country-cache-ttl: 10m
+    storage-dir: ./uploads/products       # put on a shared volume / use object storage when you run >1 instance
+    public-url-prefix: /uploads/products  # route this path (static) through the gateway or serve it from a CDN
+    max-image-size: 5MB
+    min-image-side: 400
+    max-image-side: 4096
+    max-image-pixels: 16000000
+    image-max-side: 1600
+    thumb-max-side: 360
+    jpeg-quality: 0.88
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 6MB
+      max-request-size: 60MB
+  web:
+    resources:
+      static-locations: file:./uploads/      # serves /uploads/products/** in development
+  jpa:
+    open-in-view: false
+  mvc:
+    static-path-pattern: /uploads/**
+
+---
+# ---- admin-service ----
+app:
+  internal:
+    api-key: ${INTERNAL_API_KEY}
+  admin:
+    catalog:
+      use-discovery: true                 # false + upstream-url for local runs without Eureka
+      service-id: product-service
+      upstream-url: http://localhost:8083
+      admin-id-header: X-User-Id          # set by the gateway from the verified JWT
+      roles-header: X-User-Roles
+      read-timeout: 60s
+      max-request-body: 60MB
+      audit-enabled: true
+spring:
+  servlet:
+    multipart:
+      enabled: false                      # REQUIRED: the proxy streams the raw multipart body to product-service
+
+---
+# ---- user-service ---- (nothing new: /internal/v1/countries uses the existing app.internal.api-key)

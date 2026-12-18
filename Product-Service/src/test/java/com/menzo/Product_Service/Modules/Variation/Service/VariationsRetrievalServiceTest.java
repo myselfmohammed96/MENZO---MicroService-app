@@ -1,17 +1,12 @@
 package com.menzo.Product_Service.Modules.Variation.Service;
 
-import com.menzo.Product_Service.Variation.Entity.VariationOption;
-import com.menzo.Product_Service.Enum.Components;
-import com.menzo.Product_Service.Variation.Dto.VariationDto;
-import com.menzo.Product_Service.Variation.Dto.VariationOptionsDto;
-import com.menzo.Product_Service.Variation.Service.OptionQueryService;
-import com.menzo.Product_Service.Variation.Service.VariationQueryService;
+import com.menzo.Product_Service.dep.Variation.Dto.VariationOptionsDto;
+import com.menzo.Product_Service.dep.Variation.Service.OptionQueryService;
+import com.menzo.Product_Service.dep.Variation.Service.VariationQueryService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Arrays;
 import java.util.List;
 
 @SpringBootTest

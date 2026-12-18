@@ -1,9 +1,8 @@
 package com.menzo.Product_Service.Modules.Variation.Service;
 
-import com.menzo.Product_Service.Variation.Dto.CreateVariationDto;
-import com.menzo.Product_Service.Variation.Dto.VariationDto;
-import com.menzo.Product_Service.Variation.Entity.Variation;
-import com.menzo.Product_Service.Variation.Service.VariationCommandService;
+import com.menzo.Product_Service.dep.Variation.Dto.CreateVariationDto;
+import com.menzo.Product_Service.dep.Variation.Entity.Variation;
+import com.menzo.Product_Service.dep.Variation.Service.VariationCommandService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

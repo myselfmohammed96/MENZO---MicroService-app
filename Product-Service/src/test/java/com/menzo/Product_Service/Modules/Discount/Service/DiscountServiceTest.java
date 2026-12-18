@@ -1,13 +1,13 @@
 package com.menzo.Product_Service.Modules.Discount.Service;
 
-import com.menzo.Product_Service.Discount.Dto.CreateDiscountDto;
-import com.menzo.Product_Service.Discount.Dto.DiscountMappingDto;
-import com.menzo.Product_Service.Discount.Dto.MappedContentDto;
-import com.menzo.Product_Service.Discount.Enum.CapType;
-import com.menzo.Product_Service.Discount.Enum.DiscountLevel;
-import com.menzo.Product_Service.Discount.Enum.DiscountType;
-import com.menzo.Product_Service.Discount.Enum.OperationalStatus;
-import com.menzo.Product_Service.Discount.Service.DiscountCommandService;
+import com.menzo.Product_Service.dep.Discount.Dto.CreateDiscountDto;
+import com.menzo.Product_Service.dep.Discount.Dto.DiscountMappingDto;
+import com.menzo.Product_Service.dep.Discount.Dto.MappedContentDto;
+import com.menzo.Product_Service.dep.Discount.Enum.CapType;
+import com.menzo.Product_Service.dep.Discount.Enum.DiscountLevel;
+import com.menzo.Product_Service.dep.Discount.Enum.DiscountType;
+import com.menzo.Product_Service.dep.Discount.Enum.OperationalStatus;
+import com.menzo.Product_Service.dep.Discount.Service.DiscountCommandService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

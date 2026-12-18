@@ -1,9 +1,8 @@
 package com.menzo.Product_Service.Modules.Category.Repo;
 
-import com.menzo.Product_Service.Category.Dto.ParentCategoryView;
-import com.menzo.Product_Service.Category.Entity.ProductCategory;
-import com.menzo.Product_Service.Category.Repository.CategoriesRepository;
-import com.menzo.Product_Service.GlobalComponents.Service.UtilityService;
+import com.menzo.Product_Service.dep.Category.Entity.ProductCategory;
+import com.menzo.Product_Service.dep.Category.Repository.CategoriesRepository;
+import com.menzo.Product_Service.dep.GlobalComponents.Service.UtilityService;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 import org.hibernate.Session;
@@ -12,9 +11,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.Arrays;
 import java.util.List;
-import java.util.Optional;
 
 @SpringBootTest
 class CategoriesRepoTest {

@@ -1,7 +1,7 @@
 package com.menzo.Product_Service.Modules.Product.Repo;
 
-import com.menzo.Product_Service.Product.Entity.ProductItem;
-import com.menzo.Product_Service.Product.Repository.ProductItemsRepository;
+import com.menzo.Product_Service.dep.Product.Entity.ProductItem;
+import com.menzo.Product_Service.dep.Product.Repository.ProductItemsRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;

@@ -1,11 +1,8 @@
 package com.menzo.Product_Service.Modules.Product.Repo;
 
-import com.menzo.Product_Service.Product.Repository.ProductsRepository;
-import org.junit.jupiter.api.Test;
+import com.menzo.Product_Service.dep.Product.Repository.ProductsRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
-
-import java.util.List;
 
 @SpringBootTest
 public class ProductsRepoCustomTest {
